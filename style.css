@@ -1,0 +1,41 @@
+/* สไตล์ CSS สำหรับหัวใจไบนารีใน Twenty-Five Twenty-One */
+
+/* จัดให้อยู่กึ่งกลาง และให้ดูเหมือนหน้าจอคอมพิวเตอร์เก่า */
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #1a1a1a; /* พื้นหลังสีเข้มเหมือนเทอร์มินัล */
+    font-family: 'Consolas', 'Courier New', Courier, monospace; /* ฟอนต์สไตล์โค้ด */
+    color: #00ff00; /* ตัวอักษรสีเขียวสไตล์ Matrix/เทอร์มินัล */
+}
+
+/* สไตล์สำหรับรูปหัวใจไบนารี */
+.binary-heart-container {
+    font-size: 1.2rem;
+    line-height: 1; /* ระยะห่างระหว่างบรรทัด */
+    white-space: pre; /* สำคัญ: เพื่อรักษาการเว้นวรรคและบรรทัดขึ้นใหม่ */
+    text-align: center;
+    padding: 20px;
+    border: 2px solid #004d00;
+    border-radius: 5px;
+    background-color: #0d0d0d;
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.5); /* เรืองแสงสีเขียว */
+}
+
+/* เน้นสีแดงสำหรับตัวหัวใจ */
+.heart-text {
+    color: #ff3333; /* สีแดงสำหรับตัวหัวใจ */
+    font-weight: bold;
+}
+
+/* สไตล์สำหรับข้อความด้านล่าง */
+.message {
+    margin-top: 25px;
+    font-size: 1rem;
+    color: #00cc00;
+    text-shadow: 0 0 5px rgba(0, 255, 0, 0.5);
+}
